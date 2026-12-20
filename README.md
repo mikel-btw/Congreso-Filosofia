@@ -1,6 +1,6 @@
 # Congreso Filosófico — IE José Celestino Mutis
 
-Sitio web oficial del Congreso Filosófico de la **Institución Educativa José Celestino Mutis**, colegio ubicado en Bucaramanga, Santander, Colombia.
+Sitio web oficial del Congreso Filosófico de la **Institución Educativa José Celestino Mutis**.
 
 Un proyecto de la comunidad educativa para la comunidad educativa, y para todo el mundo. Nace con la idea de preservar un espacio filosófico libre, donde cada edición suma nuevas corrientes de pensamiento que seguirán llegando.
 
