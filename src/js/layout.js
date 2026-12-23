@@ -17,9 +17,14 @@
           <a data-page="ediciones" href="${root}src/pages/ediciones.html" class="font-label text-label-lg text-crema hover:text-dorado-apagado transition-colors duration-state-change py-gutter-xs">Ediciones</a>
         </nav>
 
+        <div class="flex items-center gap-gutter-sm">
+        <button id="theme-btn" type="button" class="inline-flex items-center justify-center w-10 h-10 rounded border border-vino-tinto text-crema hover:border-dorado-apagado focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+        </button>
         <button id="menu-open-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-vino-tinto text-crema hover:border-dorado-apagado focus-visible:outline-2 focus-visible:outline-dorado-apagado">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
         </button>
+        </div>
       </div>
     </header>
 
@@ -78,6 +83,7 @@
         if (link.closest('header'))
             link.classList.add('border-b', 'border-dorado-apagado');
     });
+    window.initThemeButton();
     const openBtn = document.getElementById('menu-open-btn');
     const closeBtn = document.getElementById('menu-close-btn');
     const drawer = document.getElementById('mobile-drawer');

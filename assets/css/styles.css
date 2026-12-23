@@ -1,2 +1,33 @@
 .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
 [hidden] { display: none !important; }
+
+/* Modo oscuro: solo cambian las superficies claras */
+.dark {
+  color-scheme: dark;
+  --fondo: #1c080d;
+  --elevado: #2b0e16;
+  --borde: #5a2330;
+  --texto: #f7f1ea;
+  --texto-suave: #dac0c2;
+  --acento: #e59aaa;
+  --dorado: #cdb072;
+}
+.dark .bg-crema { background-color: var(--fondo); }
+.dark .bg-crema-elevada,
+.dark .bg-surface-container,
+.dark .hover\:bg-surface-container:hover { background-color: var(--elevado); }
+.dark .text-tinta,
+.dark .hover\:text-on-surface:hover { color: var(--texto); }
+.dark .text-tinta-suave,
+.dark .text-on-surface-variant,
+.dark .placeholder\:text-tinta-suave::placeholder { color: var(--texto-suave); }
+.dark .text-vino-tinto,
+.dark .hover\:text-vino-tinto:hover,
+.dark .hover\:text-vino-oscuro:hover,
+.dark .group:hover .group-hover\:text-vino-tinto { color: var(--acento); }
+.dark .text-dorado-oscuro { color: var(--dorado); }
+.dark .border-outline-subtle { border-color: var(--borde); }
+.dark .divide-outline-subtle > * + * { border-color: var(--borde); }
+.dark input,
+.dark textarea,
+.dark select { background-color: var(--elevado); color: var(--texto); }
