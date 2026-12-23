@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería — XIII Congreso de Filosofía 2026 | I.E. José Celestino Mutis</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../../assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body data-page="galeria" data-root="../../" class="bg-crema text-tinta font-body antialiased selection:bg-vino-tinto selection:text-crema">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <div id="site-header"></div>
+
+    <main class="flex-1">
+
+      <!-- Encabezado -->
+      <section class="bg-vino-oscuro text-crema py-section-md border-b border-vino-tinto">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-sm text-dorado-apagado">01 · MEMORIA VISUAL</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-crema">Galería fotográfica</h1>
+          <p class="font-body text-body-lg text-crema-atenua max-w-2xl">
+            Registro documental de las jornadas académicas, lecturas en auditorio y mesas de diálogo filosófico.
+          </p>
+        </div>
+      </section>
+
+      <!-- Filtros y cuadrícula masonry -->
+      <section class="bg-crema text-tinta py-section-md">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div role="group" aria-label="Filtrar fotografías por edición" class="flex flex-wrap gap-gutter-sm border-b border-outline-subtle pb-gutter-md">
+            <button type="button" data-edition="todas" class="filter-btn px-gutter-md py-gutter-xs rounded border border-vino-tinto bg-vino-tinto text-crema font-label text-label-lg">Todas</button>
+            <button type="button" data-edition="2026" class="filter-btn px-gutter-md py-gutter-xs rounded border border-outline-subtle text-tinta-suave hover:border-vino-tinto hover:text-vino-tinto font-label text-label-lg">XIII · 2026</button>
+            <button type="button" data-edition="2025" class="filter-btn px-gutter-md py-gutter-xs rounded border border-outline-subtle text-tinta-suave hover:border-vino-tinto hover:text-vino-tinto font-label text-label-lg">XII · 2025</button>
+            <button type="button" data-edition="2024" class="filter-btn px-gutter-md py-gutter-xs rounded border border-outline-subtle text-tinta-suave hover:border-vino-tinto hover:text-vino-tinto font-label text-label-lg">XI · 2024</button>
+          </div>
+
+          <div id="masonry-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-gutter-lg space-y-gutter-lg">
+            <figure data-edition="2026" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="0" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_tDId5bNEsTK3m3FoZ-yp4-cKf_DFpQSkRXHf4I67NMYAHwjPBOFTsNmWifj22jk2YLsHGHma-kwgRuuRsiH5ae9ahuQKtlD3YCkePf4q0yFtx9Pj_eXzy4ZfEKb6kot4LkTu4KtZVIcV-38pg0h8YADLo4LwxNobXL2LIHvUOpGYzaranpUjHg4uN2GXr1L-V_GKtmDSQ82yX7cJMap3QbSbXO3pcBQaNXPksxdIcrMDI1fspBvSLK-o2g" alt="Estudiante presentando ponencia en el auditorio durante la edición 2026" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Lectura en auditorio principal</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2026</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure data-edition="2025" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="1" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtwvR_optC0bbMr6SKlIyVxDU-iJGJ3CVNs2FF0dCxDSq9atHkRK_rxEPIwzpfNWlkzKwvuoGTzqtjBaLib6ClC2ePM-SeSYF8L3R_c6lUvb0AzwDjYuwHz_Q5EBr1BOcJgn-tA5u03Eu226CUSwtA4AePBbfZrLYzsCHm_WTfHdFCWLHXSJbpaiXLn81UEJ7gDPJEko-mAOWl9gwfOV9rK54Vw0JvzZXbru3uiOBNKCYEZQNkA2g20euBb2g" alt="Libros de filosofía y apuntes manuscritos sobre mesa de estudio" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Cuadernos y bibliografía</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2025</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure data-edition="2025" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="2" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzo0PFuNXx2XdroSQTL-mICAY-21o7Bag7UVPpQdtOTpfwAchwMgEnz-Pq2rLKAk4z268q3Wj9gIQoec9kLSZFSIoMEPeslSmcGfBuavyAbbW9RdT9wv2oJNEBaR0C9APz8kndvHxsdioMKG3a7HNpkyXMx2cvt5s7D7ftp6UBnlj1VSoFQTD9erGNWEEuv_JB_uI5oBAl86ydOpAIq-1uuBdVAw1txS0l_JeZ1EMn8i2FGah5b-yTRQ" alt="Mesa de diálogo estudiantil durante el XII Congreso de Filosofía 2025" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Panel sobre privacidad digital</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2025</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure data-edition="2024" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="3" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrByS6jJEWPXLQcAr_zqdh9_SGMJ8wQU4r2DhqiWZUkxc3irgGOfwFsHkqfFlXAo1mClO4hx_dcuzHsvMwPoim-o1W4_yqC6JSEEL7lTNF65Dnr5fMSDS0EtQZPm47EC881S66NUm-qDGAkRVE43-fdek3xBrKXIMo62fFLvy9wfeW-gTAj0MSQ7XEXJm86yRcWjCmDwNvQAYm22pGxTmVHwvF7-yIz7JLKa3kbhQuXBKo5J00-JQF0ARloJNA" alt="Estudiantes asistentes tomando notas durante el XI Congreso 2024" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Asistentes en jornada de mañana</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2024</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure data-edition="2026" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="4" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnKmPJRbcPBYg1gJVw8XJp41xu_2Kty4UBzvImc3_kmOTQ3eOb43on1-iivLzar815KMTQ6r-oOUUD-4TQ396PWGdFs9NL675qtvCrAVEp8R8E3_Ap8nkeaF7HR5-dTgfvEIEuIw0LRYHWI3lqZjWmwl9eKcalkDJBE8K1oNQDTHaMXiDNAFx_D6ehw_hiJJ8g83WidvWoet5BlMwduaFqrjBp1PS5U-SLdBGKWKxUzM5qNYmNj3KveoeG-mgG" alt="Docente María Inés Castellanos Fajardo en biblioteca institucional" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Coordinación académica</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2026</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure data-edition="2024" class="gallery-item break-inside-avoid bg-crema-elevada border border-outline-subtle rounded p-gutter-sm">
+              <button type="button" data-index="5" class="lightbox-trigger w-full text-left group focus-visible:outline-2 focus-visible:outline-dorado-apagado">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5ug1-fhsiPOP5LemBNgek8t6EHPErcjHEnxetutOZfOXUKejTRh7-dsNPvgrChRAinLy5NLZALa1gLZopkECGDpw_uFM56zieAUl6apw80FWOqaRyoR6MITIV8a3B-BCq_6qDJ0GmC-xLfm1YmGP7vL8Lx-Xy_SdWfXs31yUN0VmHPab3QoXn0M6kqkQ0NimgzQLT8h5zB_b-BzePZBxOJNxNzljw1PHVcU7xUqEkXfoSfheDIrc8" alt="Vista arquitectónica del recinto académico" loading="lazy" class="w-full h-auto object-cover rounded-sm">
+                <figcaption class="pt-gutter-sm flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-sm text-tinta group-hover:text-vino-tinto">Recinto de clausura XI edición</span>
+                  <span class="font-mono text-mono-sm text-tinta-suave">2024</span>
+                </figcaption>
+              </button>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Lightbox modal -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografía" class="fixed inset-0 z-50 bg-vino-oscuro/95 text-crema flex items-center justify-center p-gutter-lg hidden" hidden>
+      <button id="lb-close" type="button" aria-label="Cerrar visor" class="absolute top-gutter-lg right-gutter-lg w-10 h-10 rounded border border-vino-claro text-crema hover:border-dorado-apagado flex items-center justify-center">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+      <button id="lb-prev" type="button" aria-label="Fotografía anterior" class="w-10 h-10 rounded border border-vino-claro text-crema hover:border-dorado-apagado flex items-center justify-center mr-gutter-md">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+      <figure class="max-w-3xl w-full flex flex-col gap-gutter-md items-center">
+        <img id="lb-img" src alt class="max-h-[768px] w-auto object-contain rounded-sm border border-vino-claro" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+        <figcaption id="lb-caption" class="font-body text-body-md text-crema-atenua text-center"></figcaption>
+      </figure>
+      <button id="lb-next" type="button" aria-label="Fotografía siguiente" class="w-10 h-10 rounded border border-vino-claro text-crema hover:border-dorado-apagado flex items-center justify-center ml-gutter-md">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+      </button>
+    </div>
+
+    <!-- Footer compartido -->
+    <div id="site-footer"></div>
+
+  </div>
+
+  <script src="../../src/js/layout.js"></script>
+  <script src="../../src/js/galeria.js"></script>
+
+
+</body></html>
